@@ -1,16 +1,32 @@
-## Hi there 👋
+# Hi, I'm Om Thakkar 👋
 
-<!--
-**omthakkar-sec/omthakkar-sec** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Class 11 Student | Aspiring Cybersecurity Engineer | Harvard CS50 Cybersecurity Learner**
 
-Here are some ideas to get you started:
+📍 Based in Vadodara, India — building a strong foundation in cybersecurity, Python programming, and defensive/offensive security practices ahead of pursuing a Bachelor of Cyber Security.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+### 🛡️ Currently Learning & Building
+- 🎓 **Harvard CS50's Introduction to Cybersecurity** — Exploring account security, cryptography, network defenses, and software security
+- 🧪 **TryHackMe Labs & Advent of Cyber 2026** — Hands-on practice with Windows/Linux fundamentals, threat detection, and digital forensics ([View My Live Profile](https://tryhackme.com))
+- 🐍 **Python for Security** — Writing command-line security utilities and automation scripts
+
+---
+
+### 🚀 Featured Projects
+- **[Password Strength Checker](https://github.com)** — A Python CLI tool that evaluates password length, character complexity, and checks against common leaked credentials.
+
+---
+
+### 🧰 Skills & Tools
+![Python](https://shields.io)
+![Git](https://shields.io)
+![GitHub](https://shields.io)
+![Windows](https://shields.io)
+![Linux](https://shields.io)
+
+---
+
+### 📫 Connect & Verify
+- **TryHackMe:** [://tryhackme.com](https://tryhackme.com)
+- **GitHub:** [://github.com](https://://github.com)
